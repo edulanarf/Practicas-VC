@@ -263,6 +263,12 @@ boca_en_o = ratio_boca > 0.15
 
 ### Resultado Final
 
+<br> 
+  <p align="center">
+    <img src="images/filtro1.PNG" alt="filtro" width="500">
+    <img src="images/filtro2.PNG" alt="filtro" width="500">
+  </p>
+<br>
 
 ## Entrenamiento del detector de emociones
 Para la segunda parte entrenamos un modelo propio que mira una cara y dice qué emoción tiene. Está en el cuaderno `P5_entrenamiento_emociones.ipynb`.
@@ -390,3 +396,10 @@ En pantalla se escribe la emoción que hay que poner, el tiempo, los puntos y la
 
 ### Resultado Final
 
+<br>
+
+<p align="center">
+  <img src="images/filtro3.gif" alt="filtro" width="500">
+</p>
+
+<br>
