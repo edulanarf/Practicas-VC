@@ -399,7 +399,7 @@ En pantalla se escribe la emoción que hay que poner, el tiempo, los puntos y la
 <br>
 
 <p align="center">
-  <img src="images/filtro3.gif" alt="filtro" width="500">
+  <img src="images/filtro4.gif" alt="filtro" width="500">
 </p>
 
 <br>
